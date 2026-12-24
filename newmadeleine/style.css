@@ -1,0 +1,165 @@
+/* CSS Document */
+
+@charset "UTF-8";
+
+@font-face{
+	font-family: 'Space Grotesk';
+	src: url('fonts/SpaceGrotesk-Regular.woff2') format('woff2'),
+		url('fonts/SpaceGrotesk-Regular.woff') format ('woff');
+		font-weight: normal;
+		font-style: normal;
+		font-display: swap;
+}
+
+.html, body {
+	background: #FFFEEE;
+	font-family: 'Space Grotesk';
+	font-weight: normal;
+	font-style: normal;
+}
+
+.column {
+	float: left;
+}
+
+.base {
+	width: 50%;
+}
+
+.right {
+	width: 50%;
+	float: right;
+}
+
+.image-container {
+	padding: 2px;
+	width: 100%;
+	position: relative;
+}
+
+.rockmenusvg {
+	z-index: 2;
+	position: absolute;
+	width: 683px;
+}
+
+.rocksonrocks {
+	width: 683px;
+	position: absolute;
+	z-index: 0;
+	top: 2px;
+
+	
+}
+
+p { 
+	font-family: 'Space Grotesk';
+	padding-left: 10px;
+	margin: 0px;
+	font-size: 14px;
+	color: #106A23;
+}
+
+.rocktext {
+	top: 180px;
+	align-content: left;
+	position: absolute;
+}
+
+#rockmenu {
+	opacity: .8;
+	z-index: -1;
+	width: 683px;
+}
+
+#leftpath {
+	opacity:0;
+}
+
+#R3L{
+	opacity: 0;
+}
+
+#centerpath {
+	opacity:0;
+}
+
+#R3C {
+	opacity: 0;
+}
+
+#rightpath {
+	opacity:0;
+}
+
+#R3R {
+	opacity: 0;
+}
+
+#igpath {
+	opacity:0;
+}
+
+#igneous{
+	opacity: 0;
+}
+
+#sedpath {
+	opacity:0;
+}
+
+#sedimentary{
+	opacity: 0;
+}
+
+#metpath {
+	opacity:0;
+}
+
+#metamorphic {
+	opacity: 0;
+}
+
+#igtext {
+	opacity: 0;
+}
+
+#sedtext {
+	opacity: 0;
+}
+
+#mettext {
+	opacity: 0;
+}
+
+/*
+
+.image-container:has(#leftpath:hover) #R3L {
+	opacity: 1;
+	transition: .2s;
+}
+
+.image-container:has(#centerpath:hover) #R3C {
+	opacity: 1;
+	transition: .2s;
+}
+
+.image-container:has(#rightpath:hover) #R3R {
+	opacity: 1;
+	transition: .2s;
+}
+
+.image-container:has(#igpath:hover) #igneous {
+	opacity: 1;
+	transition: .5s;
+}
+
+.image-container:has(#sedpath:hover) #sedimentary {
+	opacity: 1;
+	transition: .5s;
+}
+
+.image-container:has(#metpath:hover) #metamorphic {
+	opacity: 1;
+	transition: .5s;
+}
